@@ -1,0 +1,12 @@
+// 导出组件
+export { default as CourseManager } from './CourseManager.vue'
+export { default as AnnouncementCenter } from './AnnouncementCenter.vue'
+export { default as DashboardPanel } from './DashboardPanel.vue'
+export { default as StudentManager } from './StudentManager.vue'
+export { default as TeacherManager } from './TeacherManager.vue'
+export { default as departmemts } from './departments.vue'
+export { default as classes } from './classes.vue'
+export { default as majors } from './majors.vue'
+export {default as cohort} from './cohort.vue'
+export {default as control} from './Control.vue'
+export {default as Repas} from './Repas.vue'
